@@ -1,0 +1,100 @@
+{"question": "how long do i have to return something i just bought", "expected_policy_ids": ["POL-01"]}
+{"question": "i opened the box of my laptop 10 days ago, can i still send it back", "expected_policy_ids": ["POL-01"]}
+{"question": "is there a restocking fee on returned electronics", "expected_policy_ids": ["POL-01"]}
+{"question": "kya 30 din ke baad bhi return kar sakte hain", "expected_policy_ids": ["POL-01"]}
+{"question": "i bought a phone 5 weeks ago and it has a dead pixel, can i return it", "expected_policy_ids": ["POL-01"]}
+{"question": "how fast will my refund reach my bank account", "expected_policy_ids": ["POL-02"]}
+{"question": "i ordered a 50 rupee phone case and want it back in cash, is that possible", "expected_policy_ids": ["POL-02"]}
+{"question": "refund paise wapas kab aayenge card pe", "expected_policy_ids": ["POL-02"]}
+{"question": "what happens to refunds on really cheap orders under 100 rupees", "expected_policy_ids": ["POL-02"]}
+{"question": "i got a refund but it was a very small order, why store credit and not card", "expected_policy_ids": ["POL-02"]}
+{"question": "my delivery is 3 days late, do i get any compensation", "expected_policy_ids": ["POL-03"]}
+{"question": "what is the store credit for late delivery", "expected_policy_ids": ["POL-03"]}
+{"question": "order late ho gaya, kya 20% credit milega", "expected_policy_ids": ["POL-03"]}
+{"question": "where is the tracking link for my order, it was dispatched 2 days ago", "expected_policy_ids": ["POL-04"]}
+{"question": "no tracking update since i ordered, is the parcel moving", "expected_policy_ids": ["POL-04"]}
+{"question": "tracking link kab aa rha hai mere order ka", "expected_policy_ids": ["POL-04"]}
+{"question": "my card payment failed but the order is still pending, what do i do", "expected_policy_ids": ["POL-05"]}
+{"question": "how long does a failed payment stay pending before i must re-pay", "expected_policy_ids": ["POL-05"]}
+{"question": "payment fail hua do baar, ab order cancel ho jayega kya", "expected_policy_ids": ["POL-05"]}
+{"question": "i was charged twice for the same order, will one of them be cancelled", "expected_policy_ids": ["POL-06"]}
+{"question": "double debit ho gaya same order pe, refund automatic hoga kya", "expected_policy_ids": ["POL-06"]}
+{"question": "how long until the duplicate charge disappears from my statement", "expected_policy_ids": ["POL-06"]}
+{"question": "can a support agent issue a 6000 rupee refund on their own", "expected_policy_ids": ["POL-07"]}
+{"question": "what is the limit on refunds an agent can approve instantly", "expected_policy_ids": ["POL-07"]}
+{"question": "badi amount ka refund ke liye supervisor ki zarurat hai kya", "expected_policy_ids": ["POL-07"]}
+{"question": "i keep entering the wrong password, now my account is blocked", "expected_policy_ids": ["POL-08"]}
+{"question": "how long does the lock last after too many failed logins", "expected_policy_ids": ["POL-08"]}
+{"question": "account lock ho gaya, turant unlock kaise kare", "expected_policy_ids": ["POL-08"]}
+{"question": "my password reset link stopped working after a while, why", "expected_policy_ids": ["POL-09"]}
+{"question": "how many password resets can i request in one day", "expected_policy_ids": ["POL-09"]}
+{"question": "reset link expire ho gya hai, naya mail kab aayega", "expected_policy_ids": ["POL-09"]}
+{"question": "can i exchange my order for a different size without paying shipping", "expected_policy_ids": ["POL-10"]}
+{"question": "what is the time limit for exchanging clothes", "expected_policy_ids": ["POL-10"]}
+{"question": "size badalna hai, kya return shipping main dena padega", "expected_policy_ids": ["POL-10"]}
+{"question": "i want to exchange for the same item in a different color, is that free", "expected_policy_ids": ["POL-10"]}
+{"question": "i moved, how do i update the delivery address of my pending order", "expected_policy_ids": ["POL-11"]}
+{"question": "the parcel is already out for delivery, can i still change the address", "expected_policy_ids": ["POL-11"]}
+{"question": "address change fee kitni hai agar parcel nikal chuka ho", "expected_policy_ids": ["POL-11"]}
+{"question": "can i apply two discount codes on one order", "expected_policy_ids": ["POL-12"]}
+{"question": "does my discount apply to the delivery charge too", "expected_policy_ids": ["POL-12"]}
+{"question": "do discount codes stack with each other", "expected_policy_ids": ["POL-12"]}
+{"question": "the customer is threatening to file a consumer complaint, what should the agent do", "expected_policy_ids": ["POL-13"]}
+{"question": "is it ok for support to promise legal outcomes to a customer", "expected_policy_ids": ["POL-13"]}
+{"question": "customer ne lawyer se case darjne ka keh diya, kya karna chahiye", "expected_policy_ids": ["POL-13"]}
+{"question": "the courier says delivered but i never got the box", "expected_policy_ids": ["POL-14"]}
+{"question": "how quickly must i report a missing parcel after the delivery scan", "expected_policy_ids": ["POL-14"]}
+{"question": "parcel missing hai, credit kab milega", "expected_policy_ids": ["POL-14"]}
+{"question": "can i permanently delete my account and my purchase history with it", "expected_policy_ids": ["POL-15"]}
+{"question": "after deleting my account, are old invoices gone forever", "expected_policy_ids": ["POL-15"]}
+{"question": "account delete karne ke baad purane orders ki receipt mil sakti hai kya", "expected_policy_ids": ["POL-15"]}
+{"question": "the seal is broken on my smartwatch, am i stuck with it now", "expected_policy_ids": ["POL-01"]}
+{"question": "got this kettle a fortnight and a day ago, used once, want my money back", "expected_policy_ids": ["POL-01"]}
+{"question": "saaman pasand nahi aaya, dabba abhi band hai, teen hafte ho gaye", "expected_policy_ids": ["POL-01"]}
+{"question": "why did i get less than what i paid after sending back the tablet", "expected_policy_ids": ["POL-01"]}
+{"question": "the money for the thing i sent back still hasn't shown in my passbook", "expected_policy_ids": ["POL-02"]}
+{"question": "it cost me 75 bucks and it's junk, i don't want points, i want actual money", "expected_policy_ids": ["POL-02"]}
+{"question": "will it go back to the same upi i used or somewhere else", "expected_policy_ids": ["POL-02"]}
+{"question": "you promised thursday, it came the next monday, what do i get out of this", "expected_policy_ids": ["POL-03"]}
+{"question": "bahut der se aaya parcel, kuch paisa ya coupon milta hai kya", "expected_policy_ids": ["POL-03"]}
+{"question": "does being 70 hours behind schedule earn me anything", "expected_policy_ids": ["POL-03"]}
+{"question": "it left your warehouse yesterday but i can't follow it anywhere", "expected_policy_ids": ["POL-04"]}
+{"question": "4 din se dispatched dikha raha hai par courier ka koi number nahi", "expected_policy_ids": ["POL-04"]}
+{"question": "bank said no but your app still has my order hanging there", "expected_policy_ids": ["POL-05"]}
+{"question": "net chala gaya beech me, order atak gaya, dobara paise kaise du", "expected_policy_ids": ["POL-05"]}
+{"question": "will you try my card again by yourself or do i have to", "expected_policy_ids": ["POL-05"]}
+{"question": "my statement shows the same amount two times within a minute", "expected_policy_ids": ["POL-06"]}
+{"question": "ek saman, do baar paisa. ab?", "expected_policy_ids": ["POL-06"]}
+{"question": "the item costs a lot, 12k. can the chat person just send it back to me", "expected_policy_ids": ["POL-07"]}
+{"question": "who has to sign off before i get 5500 back", "expected_policy_ids": ["POL-07"]}
+{"question": "it says try later, i only mistyped my pin a few times", "expected_policy_ids": ["POL-08"]}
+{"question": "andar ghus hi nahi pa raha, bol raha hai aadhe ghante ruko", "expected_policy_ids": ["POL-08"]}
+{"question": "that email you sent this morning to get back in does nothing when i tap it", "expected_policy_ids": ["POL-09"]}
+{"question": "i've hit 'forgot password' again and again today and now nothing arrives", "expected_policy_ids": ["POL-09"]}
+{"question": "these jeans pinch at the waist, what are my options", "expected_policy_ids": ["POL-10"]}
+{"question": "the sleeve ripped because my dog got it, who pays to courier it to you", "expected_policy_ids": ["POL-10"]}
+{"question": "i shifted house yesterday and my stuff is still in your warehouse", "expected_policy_ids": ["POL-11"]}
+{"question": "rider nikal chuka hai but main ghar pe nahi, doosri jagah bhej do", "expected_policy_ids": ["POL-11"]}
+{"question": "i've got a festive voucher and a welcome one, which all can i use", "expected_policy_ids": ["POL-12"]}
+{"question": "why is the courier fee the same even after my 15% code", "expected_policy_ids": ["POL-12"]}
+{"question": "i'm going to make sure the newspapers hear about this", "expected_policy_ids": ["POL-13"]}
+{"question": "mera vakil aapko notice bhejega", "expected_policy_ids": ["POL-13"]}
+{"question": "tracking shows it was handed over, but i was out and there is nothing here", "expected_policy_ids": ["POL-14"]}
+{"question": "watchman ne bhi nahi liya, app bol raha delivered", "expected_policy_ids": ["POL-14"]}
+{"question": "i closed my profile, my accountant now wants proof of what i bought last year", "expected_policy_ids": ["POL-15"]}
+{"question": "do you keep my past purchases even if i leave for good", "expected_policy_ids": ["POL-15"]}
+{"question": "charged twice and the parcel is also a week behind", "expected_policy_ids": ["POL-06", "POL-03"]}
+{"question": "i'm locked out and the unlock email has already expired", "expected_policy_ids": ["POL-08", "POL-09"]}
+{"question": "refund 9000 now or my lawyer takes over", "expected_policy_ids": ["POL-07", "POL-13"]}
+{"question": "says delivered, never came, i'll drag you to consumer forum", "expected_policy_ids": ["POL-14", "POL-13"]}
+{"question": "opened my headphones, how long do i have and when will the money arrive", "expected_policy_ids": ["POL-01", "POL-02"]}
+{"question": "wrong size and i also moved, the replacement should go to my new flat", "expected_policy_ids": ["POL-10", "POL-11"]}
+{"question": "payment failed once but now i see two debits for it", "expected_policy_ids": ["POL-05", "POL-06"]}
+{"question": "dispatched 5 days back, no tracking, and it's way past the promised date", "expected_policy_ids": ["POL-04", "POL-03"]}
+{"question": "not asking about a refund, just want the bill from an account i removed", "expected_policy_ids": ["POL-15"]}
+{"question": "no legal drama, i only want to know where my refund is", "expected_policy_ids": ["POL-02"]}
+{"question": "do you have an offline store in kolkata", "expected_policy_ids": []}
+{"question": "can i pay in monthly emi", "expected_policy_ids": []}
+{"question": "is there a warranty if the motor burns out after six months", "expected_policy_ids": []}
+{"question": "how do i change the phone number on my profile", "expected_policy_ids": []}
+{"question": "can you gift wrap my order and add a note", "expected_policy_ids": []}
