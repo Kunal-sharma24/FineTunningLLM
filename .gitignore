@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Model weights — large, re-downloadable; never in git
+models/
+adapters/
+
+# Eval outputs + logs — generated artifacts, not source
+runs/
+logs/
+
+# OS junk
+.DS_Store
