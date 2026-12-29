@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "category": {"enum": ["refund","delivery","payment","account","other"]},
+    "priority": {"enum": ["low","medium","high"]},
+    "order_id": {"type": ["string","null"]},
+    "reply": {"type": "string"},
+    "policy_source": {"type": ["string","null"]},
+    "needs_human": {"type": "boolean"}
+  },
+  "required": ["category","priority","order_id","reply","policy_source","needs_human"]
+}
